@@ -1,0 +1,33 @@
+{
+  "checkpoint_path": "S:\\NEW_YEAR\\ngiml-review\\checkpoints_cache\\CASIA2-Full-42.pt",
+  "image_path": "S:\\NEW_YEAR\\Digital-Forensics\\analysis_outputs\\ngiml\\image (1)\\input.png",
+  "device": "cpu",
+  "threshold": 0.5,
+  "normalization_mode": "imagenet",
+  "inference_mode": "symmetric_pad",
+  "crop_size": 448,
+  "probability_mean": 0.04095996916294098,
+  "probability_max": 0.7596108317375183,
+  "predicted_positive_ratio": 0.006321905180811882,
+  "checkpoint_info": {
+    "epoch": 10,
+    "missing_keys": 0,
+    "unexpected_keys": 0,
+    "skipped_mismatched_keys": 0,
+    "config_source": "train_config.model_config",
+    "fusion_channels": [
+      64,
+      128,
+      192,
+      256
+    ],
+    "default_threshold": 0.5,
+    "threshold_source": "fallback",
+    "input_size": 448,
+    "input_size_source": "model_config",
+    "resize_max_side": 448,
+    "runtime_precision": "bf16",
+    "inference_autocast_dtype": "none",
+    "inference_autocast_source": "checkpoint_precision:cpu"
+  }
+}
