@@ -1,0 +1,7 @@
+streamlit
+pillow
+opencv-python
+pymupdf
+mutagen
+pandas
+reportlab
